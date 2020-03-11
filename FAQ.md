@@ -39,4 +39,4 @@ The Vocable app uses ARKit head tracking to detect the user's face as seen in th
 
 5. How can I give my feedback to the team? 
 
-We would love your feedback! Please feel free to email us at vocable@willowtreeapps.com. We are always looking for individuals who can do some u. sability testing of the app! 
+We would love your feedback! Please feel free to email us at vocable@willowtreeapps.com. We are always looking for individuals who can do some usability testing of the app! 
