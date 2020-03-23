@@ -2,6 +2,7 @@ App Store MVP March 2020
 Device and OS Support: 
 
 iOS 13+ for iPad Pro
+2018 iPad Pro and newer (iPad Pros with TrueDepth Camera)
 
 Android OS 24 for Android tablets
 * Xperia XZ3Tablets
