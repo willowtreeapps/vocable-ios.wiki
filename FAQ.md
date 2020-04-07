@@ -9,6 +9,8 @@
 * Touch keyboard for manual input by end user or care givers 
 * Ability to add custom phrases
 * Ability to edit and delete custom phrases
+* Ability to add custom phrases
+* Ability to edit and delete custom phrases
 
 2. (iOS) I would like Vocable to have a different voice, can I change it? 
 
