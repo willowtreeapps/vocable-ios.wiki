@@ -1,13 +1,14 @@
 
 1. What features do you have in your app?
 
-Assist mode - Assist mode is a set of preset words and phrases that users can select quickly.
-Head tracking - Head tracking implementation allows users to navigate and make selections within the application using small head motions or other alternative input actions (e.g. touch, joystick method, scanning)
-Settings - For MVP, the settings screen grants users and their care givers a method to see version information about the application and reach out for developer support or provide feedback.
-Pause mode - Pause mode allows users to safely and easily pause head tracking within the application in order to avoid unintentional inputs. 
-Minimum AA accessibility with a goal of AAA - Color, size and aspect ratio aim for the highest level of accessibility guidelines. 
-Touch keyboard for manual input by end user or care givers 
-Ability to create custom presets
+* Assist mode - Assist mode is a set of preset words and phrases that users can select quickly.
+* Head tracking - Head tracking implementation allows users to navigate and make selections within the application using small head motions or other alternative input actions (e.g. touch, joystick method, scanning)
+* Settings - For MVP, the settings screen grants users and their care givers a method to see version information about the application and reach out for developer support or provide feedback.
+* Pause mode - Pause mode allows users to safely and easily pause head tracking within the application in order to avoid unintentional inputs. 
+* Minimum AA accessibility with a goal of AAA - Color, size and aspect ratio aim for the highest level of accessibility guidelines. 
+* Touch keyboard for manual input by end user or care givers 
+* Ability to add custom phrases
+* Ability to edit and delete custom phrases
 
 2. (iOS) I would like Vocable to have a different voice, can I change it? 
 
@@ -40,3 +41,7 @@ The Vocable app uses ARKit head tracking to detect the user's face as seen in th
 5. How can I give my feedback to the team? 
 
 We would love your feedback! Please feel free to email us at vocable@willowtreeapps.com. We are always looking for individuals who can do some usability testing of the app! 
+
+6. (iOS) I'm not hearing any sound from the app, is something wrong? (4/7/20)
+
+The app requires the device to not be in silent mode (i.e. the silence button on the left side of the device is "off" to ensure that sound is on; Do Not Disturb is turned off). An update is coming to override this so that a device can remain in silent mode and the spoken output can still be heard. 
