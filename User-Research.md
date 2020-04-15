@@ -1,5 +1,5 @@
 # Vocable User Research 
-## DRAFT
+
 ### If you are interested in contributing to Vocable's UX research or want to learn more, please email the primary researcher on Vocable at rachel.arsenault@willowtreeapps.com
  
 This document serves to orient future Vocable team members on what research was conducted in the February - April engagement. If you have further questions about specific activities, please contact the lead researcher on the engagement, Rachel Arsenault.  
