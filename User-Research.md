@@ -4,7 +4,7 @@
  
  This document serves to orient future Vocable team members on what research was conducted in the February - April Vocable engagement. If you have further questions about specific activities, please contact the lead researcher on the engagement, Rachel Arsenault.  
 
-### Global Research Activites and Questions
+### Global Research Activities and Questions Conducted
 
 | Research Activities | Research Questions |
 | ------------------- | ------------------ |
