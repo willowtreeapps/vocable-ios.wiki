@@ -14,7 +14,7 @@ This document serves to orient future Vocable team members on what research was 
  
 
 ### Timeline of Activities 
-You can view a [timeline of activities here](https://www.notion.so/vocableresearch/Vocable-Timeline-287e84fd1b0f4310bba18d4e3ca624d8)
+You can view a [timeline of activities here](https://www.notion.so/vocableresearch/Vocable-Timeline-287e84fd1b0f4310bba18d4e3ca624d8). 
 
     
 ### Lingering Research Questions and Activities
