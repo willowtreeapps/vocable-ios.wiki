@@ -16,6 +16,9 @@ This page serves to orient future team members on what research was conducted in
 ### Timeline of Activities 
 You can view a [timeline of activities here](https://www.notion.so/vocableresearch/Vocable-Timeline-287e84fd1b0f4310bba18d4e3ca624d8). 
 
+### Feature Prioritization
+You can view a table of all potential features, their user priority, and their tech lifts here [here](https://docs.google.com/document/d/1l0P_bZ-bRZKK-Ml-QGpisWa0sYKesHdoFV9dG-b0HF8/edit?usp=sharing)
+
     
 ### Lingering Research Questions and Activities
 
