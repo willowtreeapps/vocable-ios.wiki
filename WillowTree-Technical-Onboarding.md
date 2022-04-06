@@ -22,7 +22,7 @@ If you already have it installed, you may want to run `brew upgrade fastlane` to
 2. Ensure you are on the develop branch
 3. `cd` to the project directory in Terminal
 
-### If you already have an enrolled test device
+### Set up provisioning environment
 1. Paste in `fastlane wt_setup_build_environment` and hit return
 2. Once it completes, you should be prepared to build and run on a physical device
 
