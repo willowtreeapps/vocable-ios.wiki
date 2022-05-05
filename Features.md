@@ -1,8 +1,7 @@
-App Store MVP March 2020
+App Store MVP May 2022
 Device and OS Support: 
 
-iOS 13+ for iPad Pro
-2018 iPad Pro and newer (iPad Pros with TrueDepth Camera)
+iOS 14+ Devices with TrueDepth camera and most devices with Apple Neural Engine.
 
 Android OS 24 for Android tablets
 * Xperia XZ3Tablets
