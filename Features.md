@@ -97,8 +97,6 @@ Handsets
 
 
 Future Feature Idea Backlog
-* Customized categories
-* The ability for users to customize categories by creating their own as well as editing or renaming pre-existing categories, words or phrases
 * Custom sorting and placement
 * The ability for users to rearrange words, phrases or categories on the screen and within the categories 
 * Use of head tracking for volume control
@@ -107,7 +105,6 @@ Future Feature Idea Backlog
 * The ability for the app to support alternative keyboards for entering custom words or phrases
 * Support for all four modality options: head tracking, joystick, scanning and touch
 * History 
-* Ability to view and reuse past inputs
 * Ability to re-calibrate
 * The ability for users to recalibrate when head tracking system to better align with their movements
 * Audio feedback for navigation
